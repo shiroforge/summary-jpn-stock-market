@@ -1,14 +1,16 @@
 {
  "schema_version": 4,
  "date": "2026-12-18",
- "generated_at": "2026-12-18T06:50:48.700742Z",
+ "generated_at": "2026-12-18T18:04:27.646409Z",
  "sources": [
   "yfinance",
   "JPX TOPIX構成銘柄ウエイト（2026-09-30時点）",
   "Yahoo!ファイナンス（TOPIX）",
-  "RSS（NHK経済、Yahoo!ニュース経済、Yahoo!ニュース国際、日経速報、Google News 株式、Google News ビジネス、東洋経済）"
+  "RSS（NHK経済、Yahoo!ニュース経済、Yahoo!ニュース国際、日経速報、東洋経済）"
  ],
- "warnings": [],
+ "warnings": [
+  "一部のニュースを取得できませんでした（Google News 株式、Google News ビジネス）。"
+ ],
  "comment": "日経平均は+1.20%、TOPIXは+0.74%。その他製品・石油・石炭製品が上昇を主導し、サービス業・空運業が軟調。テーマでは「サイバーセキュリティ」(+2.48%)が強い。「創薬・バイオ」(-6.01%)は売られた。",
  "quotes": [
   {
@@ -168,13 +170,13 @@
    "name": "日経平均先物(CME)",
    "ticker": "NIY=F",
    "category": "futures_vol",
-   "close": 60545.0,
-   "change": -1020.0,
-   "change_pct": -1.66,
-   "change_5d_pct": 6.57,
-   "change_20d_pct": 10.98,
-   "change_5d": 3730.0,
-   "change_20d": 5990.0,
+   "close": 61475.0,
+   "change": -90.0,
+   "change_pct": -0.15,
+   "change_5d_pct": 8.2,
+   "change_20d_pct": 12.68,
+   "change_5d": 4660.0,
+   "change_20d": 6920.0,
    "spark": [
     57960.0,
     57405.0,
@@ -195,7 +197,7 @@
     56570.0,
     57570.0,
     61565.0,
-    60545.0
+    61475.0
    ],
    "as_of": "2026-12-18",
    "is_proxy": false,
@@ -244,13 +246,13 @@
    "name": "ドル円",
    "ticker": "USDJPY=X",
    "category": "fx",
-   "close": 161.03,
-   "change": -1.113,
-   "change_pct": -0.69,
-   "change_5d_pct": -0.33,
-   "change_20d_pct": 0.83,
-   "change_5d": -0.529,
-   "change_20d": 1.324,
+   "close": 161.58,
+   "change": -0.568,
+   "change_pct": -0.35,
+   "change_5d_pct": 0.01,
+   "change_20d_pct": 1.17,
+   "change_5d": 0.016,
+   "change_20d": 1.869,
    "spark": [
     158.931,
     159.009,
@@ -271,7 +273,7 @@
     161.762,
     161.793,
     162.144,
-    161.031
+    161.576
    ],
    "as_of": "2026-12-18",
    "is_proxy": false,
@@ -282,13 +284,13 @@
    "name": "ユーロ円",
    "ticker": "EURJPY=X",
    "category": "fx",
-   "close": 172.9,
-   "change": -0.127,
-   "change_pct": -0.07,
-   "change_5d_pct": -0.55,
-   "change_20d_pct": -1.29,
-   "change_5d": -0.961,
-   "change_20d": -2.264,
+   "close": 172.73,
+   "change": -0.304,
+   "change_pct": -0.18,
+   "change_5d_pct": -0.65,
+   "change_20d_pct": -1.39,
+   "change_5d": -1.138,
+   "change_20d": -2.441,
    "spark": [
     174.374,
     173.444,
@@ -309,7 +311,7 @@
     173.778,
     174.081,
     173.031,
-    172.904
+    172.727
    ],
    "as_of": "2026-12-18",
    "is_proxy": false,
@@ -320,15 +322,14 @@
    "name": "S&P500",
    "ticker": "^GSPC",
    "category": "overseas",
-   "close": 7196.6,
-   "change": 222.52,
-   "change_pct": 3.19,
-   "change_5d_pct": 2.13,
-   "change_20d_pct": -1.73,
-   "change_5d": 150.0303,
-   "change_20d": -127.0298,
+   "close": 7292.0,
+   "change": 95.3999,
+   "change_pct": 1.33,
+   "change_5d_pct": 3.2,
+   "change_20d_pct": 1.62,
+   "change_5d": 225.8301,
+   "change_20d": 116.1699,
    "spark": [
-    7175.8301,
     6910.3901,
     7237.1699,
     7201.0898,
@@ -347,9 +348,10 @@
     6984.5801,
     6893.46,
     6974.0801,
-    7196.6001
+    7196.6001,
+    7292.0
    ],
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "is_proxy": false,
    "unit": ""
   },
@@ -358,15 +360,14 @@
    "name": "NASDAQ",
    "ticker": "^IXIC",
    "category": "overseas",
-   "close": 24420.18,
-   "change": 971.6797,
-   "change_pct": 4.14,
-   "change_5d_pct": 4.65,
-   "change_20d_pct": -0.04,
-   "change_5d": 1085.8398,
-   "change_20d": -9.7012,
+   "close": 24753.5,
+   "change": 333.3242,
+   "change_pct": 1.36,
+   "change_5d_pct": 4.94,
+   "change_20d_pct": 3.66,
+   "change_5d": 1165.543,
+   "change_20d": 874.3047,
    "spark": [
-    23879.1992,
     22617.7305,
     24089.5605,
     23733.5391,
@@ -385,9 +386,10 @@
     23308.75,
     23106.4297,
     23448.5,
-    24420.1797
+    24420.1797,
+    24753.5039
    ],
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "is_proxy": false,
    "unit": ""
   },
@@ -396,15 +398,14 @@
    "name": "NYダウ",
    "ticker": "^DJI",
    "category": "overseas",
-   "close": 48973.79,
-   "change": 1057.3672,
-   "change_pct": 2.21,
-   "change_5d_pct": -0.36,
-   "change_20d_pct": -2.44,
-   "change_5d": -174.8008,
-   "change_20d": -1224.3828,
+   "close": 49660.31,
+   "change": 686.5195,
+   "change_pct": 1.4,
+   "change_5d_pct": 1.36,
+   "change_20d_pct": 1.15,
+   "change_5d": 666.4297,
+   "change_20d": 563.25,
    "spark": [
-    49097.0586,
     48147.3281,
     49595.3086,
     50018.6992,
@@ -423,9 +424,10 @@
     48499.5508,
     47713.5117,
     47916.4219,
-    48973.7891
+    48973.7891,
+    49660.3086
    ],
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "is_proxy": false,
    "unit": ""
   },
@@ -434,15 +436,14 @@
    "name": "SOX指数",
    "ticker": "^SOX",
    "category": "overseas",
-   "close": 10180.03,
-   "change": 810.1006,
-   "change_pct": 8.65,
-   "change_5d_pct": 15.75,
-   "change_20d_pct": 5.46,
-   "change_5d": 1385.0801,
-   "change_20d": 527.2305,
+   "close": 10136.9,
+   "change": -43.1338,
+   "change_pct": -0.42,
+   "change_5d_pct": 10.57,
+   "change_20d_pct": 7.61,
+   "change_5d": 969.0566,
+   "change_20d": 717.1768,
    "spark": [
-    9419.7197,
     8408.5898,
     9588.0498,
     8832.5,
@@ -461,9 +462,10 @@
     8886.0801,
     8840.1904,
     9369.9297,
-    10180.0303
+    10180.0303,
+    10136.8965
    ],
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "is_proxy": false,
    "unit": ""
   },
@@ -472,15 +474,14 @@
    "name": "VIX",
    "ticker": "^VIX",
    "category": "overseas",
-   "close": 20.38,
-   "change": -3.39,
-   "change_pct": -14.26,
-   "change_5d_pct": -22.3,
-   "change_20d_pct": -28.34,
-   "change_5d": -5.85,
-   "change_20d": -8.06,
+   "close": 18.21,
+   "change": -2.17,
+   "change_pct": -10.65,
+   "change_5d_pct": -21.68,
+   "change_20d_pct": -49.26,
+   "change_5d": -5.04,
+   "change_20d": -17.68,
    "spark": [
-    35.89,
     26.62,
     26.36,
     28.29,
@@ -499,9 +500,10 @@
     24.61,
     25.4,
     23.77,
-    20.38
+    20.38,
+    18.21
    ],
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "is_proxy": false,
    "unit": ""
   },
@@ -700,15 +702,14 @@
    "name": "米国 3ヶ月",
    "ticker": "^IRX",
    "category": "rates",
-   "close": 4.28,
-   "change": 0.005,
-   "change_pct": 0.12,
-   "change_5d_pct": 0.94,
-   "change_20d_pct": 3.26,
-   "change_5d": 0.04,
-   "change_20d": 0.135,
+   "close": 4.287,
+   "change": 0.007,
+   "change_pct": 0.16,
+   "change_5d_pct": 0.99,
+   "change_20d_pct": 3.38,
+   "change_5d": 0.042,
+   "change_20d": 0.14,
    "spark": [
-    4.147,
     4.122,
     4.147,
     4.168,
@@ -727,9 +728,10 @@
     4.263,
     4.272,
     4.275,
-    4.28
+    4.28,
+    4.287
    ],
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "is_proxy": false,
    "unit": "%"
   },
@@ -776,15 +778,14 @@
    "name": "米国 10年",
    "ticker": "^TNX",
    "category": "rates",
-   "close": 4.971,
-   "change": 0.076,
-   "change_pct": 1.55,
-   "change_5d_pct": 0.85,
-   "change_20d_pct": -1.88,
-   "change_5d": 0.042,
-   "change_20d": -0.095,
+   "close": 4.979,
+   "change": 0.008,
+   "change_pct": 0.16,
+   "change_5d_pct": 1.97,
+   "change_20d_pct": -1.44,
+   "change_5d": 0.096,
+   "change_20d": -0.073,
    "spark": [
-    5.052,
     4.912,
     4.918,
     4.904,
@@ -803,9 +804,10 @@
     4.859,
     4.839,
     4.895,
-    4.971
+    4.971,
+    4.979
    ],
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "is_proxy": false,
    "unit": "%"
   },
@@ -814,15 +816,14 @@
    "name": "米国 30年",
    "ticker": "^TYX",
    "category": "rates",
-   "close": 5.364,
-   "change": 0.066,
-   "change_pct": 1.25,
-   "change_5d_pct": 1.15,
-   "change_20d_pct": -0.89,
-   "change_5d": 0.061,
-   "change_20d": -0.048,
+   "close": 5.375,
+   "change": 0.011,
+   "change_pct": 0.21,
+   "change_5d_pct": 2.05,
+   "change_20d_pct": -0.48,
+   "change_5d": 0.108,
+   "change_20d": -0.026,
    "spark": [
-    5.401,
     5.303,
     5.294,
     5.292,
@@ -841,9 +842,10 @@
     5.242,
     5.243,
     5.298,
-    5.364
+    5.364,
+    5.375
    ],
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "is_proxy": false,
    "unit": "%"
   },
@@ -852,13 +854,13 @@
    "name": "WTI原油",
    "ticker": "CL=F",
    "category": "commodity",
-   "close": 80.63,
-   "change": -0.88,
-   "change_pct": -1.08,
-   "change_5d_pct": 4.44,
-   "change_20d_pct": -3.99,
-   "change_5d": 3.43,
-   "change_20d": -3.35,
+   "close": 81.04,
+   "change": -0.47,
+   "change_pct": -0.58,
+   "change_5d_pct": 4.97,
+   "change_20d_pct": -3.5,
+   "change_5d": 3.84,
+   "change_20d": -2.94,
    "spark": [
     80.17,
     82.05,
@@ -879,7 +881,7 @@
     76.08,
     78.34,
     81.51,
-    80.63
+    81.04
    ],
    "as_of": "2026-12-18",
    "is_proxy": false,
@@ -890,13 +892,13 @@
    "name": "金",
    "ticker": "GC=F",
    "category": "commodity",
-   "close": 3691.5,
-   "change": -43.1001,
-   "change_pct": -1.15,
-   "change_5d_pct": -1.39,
-   "change_20d_pct": 5.01,
-   "change_5d": -52.2,
-   "change_20d": 176.1001,
+   "close": 3671.1,
+   "change": -63.5,
+   "change_pct": -1.7,
+   "change_5d_pct": -1.94,
+   "change_20d_pct": 4.43,
+   "change_5d": -72.5999,
+   "change_20d": 155.7002,
    "spark": [
     3651.3999,
     3561.8999,
@@ -917,7 +919,7 @@
     3738.1001,
     3638.8,
     3734.6001,
-    3691.5
+    3671.1001
    ],
    "as_of": "2026-12-18",
    "is_proxy": false,
@@ -4193,7 +4195,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 7
   },
   {
    "key": "game_ent",
@@ -5001,7 +5003,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "insurance",
@@ -5968,7 +5970,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   },
   {
    "key": "pharma",
@@ -6307,7 +6309,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   },
   {
    "key": "semi_equipment",
@@ -6766,7 +6768,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 6
+   "news_count": 4
   },
   {
    "key": "defense",
@@ -6919,7 +6921,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 3
   },
   {
    "key": "banks",
@@ -7039,7 +7041,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 12
+   "news_count": 9
   },
   {
    "key": "power_utilities",
@@ -7987,7 +7989,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 0
   },
   {
    "key": "next_gen_battery",
@@ -8354,7 +8356,7 @@
      ]
     }
    ],
-   "news_count": 10
+   "news_count": 5
   },
   {
    "key": "inbound",
@@ -9923,51 +9925,23 @@
  },
  "news": [
   {
-   "title": "東証前引け 日経平均は続伸 一時1100円高、AI・半導体がけん引",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RZ0piZkpXWGt6TXJKVlpld2xNSDd2a3FfWmphaEdOUnAtekEwajZYU01RUWNZYlVtM1U3M3hXV1VJRWxXNWc5R2UxTjFPZVVqSkV3Nmx1MU9XOUl6SGRoZ2dfaW9odnlPaVpaZA?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-18T02:51:16Z",
+   "title": "【円安は終わらない】唐鎌大輔氏が2027年のドル円相場を展望／円安が「新たな次元」に入る“きっかけ”／「円安抑止のための利上げ」に限界？／AI投資の“波乱”がもたらす為替影響／貿易赤字はどこまで拡大？",
+   "url": "https://toyokeizai.net/articles/-/968040?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済",
+   "published_at": "2026-12-18T10:00:00Z",
    "tags": [
-    "semiconductor",
-    "ai_datacenter"
-   ]
-  },
-  {
-   "title": "東証寄り付き 日経平均は続伸 一時800円高、AI半導体がけん引",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDT01yd2JVRFN3QTdpWVZWUk9QS0ZldTVUcm54bWJSeGFNYzlfYWR0Z2xFUF94TXc0RU95eUppa2RWRkJZSGVCS1BfNDZoWGRKU1dNbHNCZEpQTGNnVWJzLVdDdXlPNTM5dXZRWg?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-18T00:30:14Z",
-   "tags": [
-    "semiconductor",
-    "ai_datacenter"
-   ]
-  },
-  {
-   "title": "エアトリ[6191]：出資先である株式会社GROWTH VERSEの東証グロースへの上場のお知らせ ～当社出資先第25号IPO案件～ 2026年12月18日(適時開示) ：日経会社情報DIGITAL",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wcC1uQ09CYW44SjF4VFhnbF9UUWZfWmlhNGVfM3hjMzdzWmU0VUxqWWQ2Q3Aya25ITW4xaEs1Yl9xSjgyWlhaZFlZNnJkbTBIMjdHUGNkbk92dld3N3hLNkFraUtLSk5NMXc?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-17T23:00:00Z",
-   "tags": [
-    "ipo",
-    "game_ent"
-   ]
-  },
-  {
-   "title": "日経平均は653円高、日銀総裁の会見や米経済指標に関心(フィスコ)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQmtoSmY4U0hRakdfQ2VES0wzakYxWHZVU0dlTUFCTDRlcUh0Zjl5YXo3ejVCc2NrQlczc2Z4eW4yN1ktVmk2MVduZWotN3I4WTc5UV9Bcnc5VXNXQWxVN2tIWXN2bkt1UjI2aFVJQ251YUNWVzNfa3FNZEZMeVhvVkowWHhCZGc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-18T05:52:05Z",
-   "tags": [
+    "ai_datacenter",
     "banks"
    ]
   },
   {
-   "title": "日経平均は653円高、日銀総裁の会見や米経済指標に関心",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SdEpyZUFNVFhrSS1QMGRxdUxPeDNEZEw4LXlCMGJLSHZPeFE3UGt3R2RnSTlSXzF0OEdLNzlDSTZ1aVBPVk1vU1FmSFdPa1NtdS1rdlplVDVMNHZmVUtYWURR?oc=5",
-   "source": "株探",
-   "published_at": "2026-12-18T05:52:05Z",
+   "title": "株価 6万円台を回復 AI・半導体関連の銘柄に買い注文が広がる",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93577",
+   "source": "NHK経済",
+   "published_at": "2026-12-18T07:32:09Z",
    "tags": [
-    "banks"
+    "semiconductor",
+    "ai_datacenter"
    ]
   },
   {
@@ -9981,151 +9955,12 @@
    ]
   },
   {
-   "title": "日経平均は663円高、日銀会合通過で安心感も(フィスコ)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2dCd2R1bE1SallGVFRyVVVmRHE3SGpVcEtxazVpdTFIRjZYeDhpcjhsNzlvOXhyS25XaFJoREJfSzdyLXo0WkFCV1g1cC1ITzg3SVZYM3pMYWt5UnZsSzJnU2ticDJIOVMydHE1ZFI3bXRtYkpNRnpIWExfX29mX3BrY3haaEE?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-18T04:53:14Z",
-   "tags": [
-    "banks"
-   ]
-  },
-  {
-   "title": "東証後場寄り 日経平均は強含み 日銀利上げ「予想通り」",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGOUJtRDZWMEhLeTVqOUZEV3F0RWVwUjhia2o5NDNPMGRjNW5hM29hRW1DOUFmLXNmVXhMUlpPN3NsTjYyVWRqUUxsaV9Hcmt3dkR3S19xT1Iyb1ROckZfa2VZNHlXcFR6SXlRQw?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-18T04:00:07Z",
-   "tags": [
-    "banks"
-   ]
-  },
-  {
-   "title": "株価 一時1100円超上昇 6万円台を回復 AI半導体関連に買い注文",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93577",
+   "title": "【詳しく】日銀が利上げ 政策金利1.5％に 年3回はバブル期以来",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
    "source": "NHK経済",
-   "published_at": "2026-12-18T03:12:03Z",
-   "tags": [
-    "semiconductor",
-    "ai_datacenter"
-   ]
-  },
-  {
-   "title": "日経平均586円高、6万円回復 「売り疲れ」投資家がAI株買い",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Qam5OZ1pTX3BYYkdtM05iZ1R0YXRjeTZtX3MwZGs4dnVGazdGMnpzblFjMm1fSE01clIzMDJoenRHV0RBQmN0UWlXYmFzblRhb3Z0UUhPNkpFbDY4LUo3enZCSzRVci1jU3ZBNw?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-18T02:56:38Z",
-   "tags": [
-    "ai_datacenter"
-   ]
-  },
-  {
-   "title": "フォリオHD、東証グロースに新規上場 AI運用のパイオニア",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NbW5Kbmh4WXY0OFRncUp1Tzl5Nm1zeldocjV4cWoxd3JtUEJJMmtfWXJWRUNLUmF5OEI0aDduNnB1UGtFZGpLcE9OekNXUkRBbWR4VDFR?oc=5",
-   "source": "ニッキンONLINE",
-   "published_at": "2026-12-18T02:09:00Z",
-   "tags": [
-    "ai_datacenter",
-    "ipo"
-   ]
-  },
-  {
-   "title": "（朝）米国市場は3指数揃って上昇 半導体などAI関連株の割安感が意識され買いが優勢の展開",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04cTZtM2NZZGxzUW8xdDVpeUpFdEdaTkM5bnRKSHdvWGxibnlJQllVNDNXdklyVU8xa0pnSVcwd2JWLVZ4a2xXQ2Yta0cwRTVHOGszZtIBV0FVX3lxTFBxTFRkcTMwaFQxajFGT2JYWER5bzl1SE5zazAzeWpFbGFHOHBpZWU4RGtJUVFnbmhLbV9reFpLMjEzdFVTTnJXSGZfQ2ttQ1FBRzRwMWVyQQ?oc=5",
-   "source": "マネクリ",
-   "published_at": "2026-12-17T23:41:00Z",
-   "tags": [
-    "semiconductor",
-    "ai_datacenter"
-   ]
-  },
-  {
-   "title": "【速報】米・11月住宅建設許可件数速報は119.1万戸｜FX・為替ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MUlhJX0Y2SE9qSXgxZHdmQkdKTVhHaFpSbXNPY0d1SmRLajNyTXduZ0VxclJRdEVDMVNtZnQ1emJKdms1SXhDazVZNG80dnliQ1E?oc=5",
-   "source": "ザイFX！",
-   "published_at": "2026-12-17T13:33:00Z",
-   "tags": [
-    "real_estate",
-    "construction"
-   ]
-  },
-  {
-   "title": "三菱UFJなど銀行株が小動き 日銀利上げ決定も「先々の景気減速意識」",
-   "url": "https://www.nikkei.com/article/DGXZQOFL183RC0Y6A211C2000000/",
-   "source": "日経速報",
-   "published_at": "2026-12-18T06:12:53Z",
+   "published_at": "2026-12-18T11:00:39Z",
    "tags": [
     "banks"
-   ]
-  },
-  {
-   "title": "日経平均VIは上昇、日銀総裁の会見も警戒(フィスコ)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0U4V1BLNlJIRkpiQzBkNTNKMkJET2hfcnNXSUdaM0ZwWGphbTV2My0yb3UtT3JWNHp1bVRqOEhlYjdEODAtWGVEN1hxTlRRMFpla29za2x6ZGd4N25WRWJuMjd2aEs4S0J0cUx5TG9sNXlhRnI3TFpfWmtXSk9PTkxQMjhXZmc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-18T05:23:24Z",
-   "tags": [
-    "banks"
-   ]
-  },
-  {
-   "title": "日銀が今年3回目の利上げ決定 日経平均はやや持ち直す",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53cC1nVTNSQWRnUnQ5UmF1R01YakFLdUFJX21RTG54SFR2aU5BUmhNOG84c0NYRTYwYkZ0V1VhanNfZ0ZyWm1Eb3duWjZ1VWtJX24yZA?oc=5",
-   "source": "日経CNBC online",
-   "published_at": "2026-12-18T04:18:30Z",
-   "tags": [
-    "banks"
-   ]
-  },
-  {
-   "title": "午前の日経平均は続伸、一時1100円超高 半導体株上昇で",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQU5iYTJsVThfWmJUbVBwYkRXQVpHT1Vvc0YzSkh2MXVydHlRVUJVNzBMZm40SVc4VTJLLUIySE1MaDJUOWRTeDdPTVlPYnRTbERpY1AyU29YTVJ6dkZBTUhyVWkxNjZvczJtY0ZSY05qeXRoWlNqbll4TWJzRk80WkRGMHlXZw?oc=5",
-   "source": "Reuters",
-   "published_at": "2026-12-18T03:14:04Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "午前の日経平均は続伸、一時1100円超高 半導体株上昇で（ロイター）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vbTZjQlZOX0lpdW1NWER1dDMycUxoTlNRamp4Z3BjakFWcXVGQko2R0hjZFY2U1EtMUZ4TWx6UUF1bk95bEFvZWlDQlRmRFRFY3dqRjlidlo3bHJhTE9yNlRtY1l2WkwwMy1aWGNRTzREMl9TU1dyMlBsSTBPREE?oc=5",
-   "source": "Yahoo!ニュース",
-   "published_at": "2026-12-18T02:48:10Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "日経平均は続伸で寄り付く、米株高の流れ引き継ぐ 半導体株高い",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMS1XYmRLQmQzaHB2b3BvNW9wNVh4Z0Q2cDMyN2JmT1FqenY2Y1FDLTFNNkVWWFBjUzloRTBBR3NCU0xrdDdnOEdreU1xWWlISHVRQTJVYUtCTFhmcVE1SFd3UWliZUoxNWVRWk9lYTllQ1hSTU80MktVOE5uR2FyOWVYZ3ZjZw?oc=5",
-   "source": "Reuters",
-   "published_at": "2026-12-18T00:21:06Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "日経平均、続伸で始まる 1週間ぶり6万円台 米半導体株高で",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51aUFFVVNIN0dLMkpucUV1MjIybTU2c2I0Y2l6b05Ia0NPMWhtQ2psY2dGanA5OUxFeDU4aXh6dlgwbzJ1bWx6X2dDcE9GbHZ4UlBHVVUzLXk5ZUptMlBUU3J5R3JZRUQzRmstSw?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-18T00:09:00Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "なぜ日米の銀行株は下落している？「悪い金利上昇」への転換と今後の注目点（土信田雅之）",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZeHQwLVYxY1RmX04zZ3gyOEoyekdKckRPVjQ3ODU1a25tbHNyUEM2MFpYUWxBSWp4MVFaemFfWlBpc0J1ZE5xNkVkakxFVTRybzNvZkYwNXVSZw?oc=5",
-   "source": "トウシル",
-   "published_at": "2026-12-17T23:00:00Z",
-   "tags": [
-    "banks"
-   ]
-  },
-  {
-   "title": "日経平均、米NVIDIA株急伸が追い風に（先読み株式相場）",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CbTJ0TXgtZnFoRVpCVjk2eW9GWXlINFEyZXBUdWRneHN4X0JnR2lESVJja3NsNG40aXJaRU9xdDNia3pvNUt2TEg1MlhybU1jZlB0ZHYwNGl6bEdBRlZEWC1kMjFteEd4Zmppaw?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-17T22:30:00Z",
-   "tags": [
-    "semiconductor"
    ]
   },
   {
@@ -10139,51 +9974,21 @@
    ]
   },
   {
-   "title": "【ライブ速報中】日銀 植田総裁が会見 利上げの理由 どう説明",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
-   "source": "NHK経済",
-   "published_at": "2026-12-18T06:50:22Z",
-   "tags": [
-    "banks"
-   ]
-  },
-  {
-   "title": "東証続伸、716円高 米国株高の流れ引き継ぐ（共同通信）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtTHFIUUFpdHc5S1NzaFQ4RmFoNUdxNlFlbTdnQU5VNmdMSDB3ZGZ6MlMwa1Bsd24tbkFVTjFBQm5jY0NoalA5ZUNQcWM0X0IyX0R1czEyN2tfbjhsWlF1SGNVVklaa0E4cHVaZFI1SllpMUdBTnJXTjYwcUpRM1k?oc=5",
-   "source": "Yahoo!ニュース",
-   "published_at": "2026-12-18T06:40:44Z",
-   "tags": []
-  },
-  {
-   "title": "日経平均18日大引け＝続伸、716円高の6万482円(株探ニュース)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdUFLUW8tb2l1LXZ1UkxYb1g2OTFnZ0lIUnRYR0lFRDBNWk1YMG80RGNLeHl4Vy1XN29MM0F1bHhRU200YzVqWV9lV3FDek1kN3ZDbndkQzhNbnoyTmlaZGNHdDg4VXNhSVJ5cW1ZeWhJdElPR252SFlnMC0tVGI1LW5JSEVJM00?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-18T06:32:59Z",
-   "tags": []
-  },
-  {
-   "title": "中継・日銀総裁会見 利上げ決定",
-   "url": "https://news.yahoo.co.jp/pickup/6606698?source=rss",
-   "source": "Yahoo!ニュース経済",
-   "published_at": "2026-12-18T06:28:33Z",
-   "tags": [
-    "banks"
-   ]
-  },
-  {
-   "title": "15時の日経平均は572円高の6万338円、アドテストが257.82円押し上げ(株探ニュース)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbEJSeWdMd3ZZQU1ILXYxcFp3X0lvOXZjb3hyLTBwNFNmcU9OMWFwVkRxYlptUERvNDY4cEwtN1pHUWNRLXNmazhScHlWNTk0SzJaaXVxaHRqNzB0ckRvc2k4NkNoQk42eV9NLVBDWWNmTGhyMGduVVdpNVJDdTEzeThLTEpXNU0?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-18T06:01:43Z",
-   "tags": []
-  },
-  {
-   "title": "台湾株18日 3日続伸、米半導体株高を好感 ホンハイ3%高",
-   "url": "https://www.nikkei.com/article/DGXZQOFL1413Z0U6A211C2000000/",
+   "title": "利上げ継続の日銀、次の山場は「来春」 ゴール探る市場と温度差",
+   "url": "https://www.nikkei.com/article/DGXZQOUB16AFA0W6A211C2000000/",
    "source": "日経速報",
-   "published_at": "2026-12-18T05:48:44Z",
+   "published_at": "2026-12-18T17:00:00Z",
    "tags": [
-    "semiconductor"
+    "banks"
+   ]
+  },
+  {
+   "title": "銀行で預金金利の引き上げ相次ぐ",
+   "url": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
+   "source": "Yahoo!ニュース経済",
+   "published_at": "2026-12-18T11:16:52Z",
+   "tags": [
+    "banks"
    ]
   },
   {
@@ -10193,6 +9998,204 @@
    "published_at": "2026-12-18T05:29:12Z",
    "tags": [
     "banks"
+   ]
+  },
+  {
+   "title": "ダウ平均株価 1057ドル上昇 半導体などハイテク株に買い",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93445",
+   "source": "NHK経済",
+   "published_at": "2026-12-17T21:58:05Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "日銀 金融政策決定会合2日目 利上げを決定へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93415",
+   "source": "NHK経済",
+   "published_at": "2026-12-17T20:11:00Z",
+   "tags": [
+    "banks"
+   ]
+  },
+  {
+   "title": "日銀金融政策決定会合始まる ことし3回目の利上げか最終判断へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93129",
+   "source": "NHK経済",
+   "published_at": "2026-12-17T08:10:00Z",
+   "tags": [
+    "banks"
+   ]
+  },
+  {
+   "title": "ロンドン外為18日 ユーロ、対ドルで下落 米利上げ観測が根強く",
+   "url": "https://www.nikkei.com/article/DGXZQOFL18D390Y6A211C2000000/",
+   "source": "日経速報",
+   "published_at": "2026-12-18T17:02:54Z",
+   "tags": [
+    "banks"
+   ]
+  },
+  {
+   "title": "「防御優位」の構造つくれ 安全保障関連3文書改定、日米識者の見方",
+   "url": "https://www.nikkei.com/article/DGXZQOGN1800T0Y6A211C2000000/",
+   "source": "日経速報",
+   "published_at": "2026-12-18T17:00:00Z",
+   "tags": [
+    "defense"
+   ]
+  },
+  {
+   "title": "中国、安保3文書改定を非難 「専守防衛の原則から逸脱」",
+   "url": "https://www.nikkei.com/article/DGXZQOCB18AP80Y6A211C2000000/",
+   "source": "日経速報",
+   "published_at": "2026-12-18T15:32:52Z",
+   "tags": [
+    "defense"
+   ]
+  },
+  {
+   "title": "菓子メーカー「カバヤ食品」に不正アクセス 製品出荷など停止",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de94095",
+   "source": "NHK経済",
+   "published_at": "2026-12-18T15:05:04Z",
+   "tags": [
+    "cyber_security"
+   ]
+  },
+  {
+   "title": "カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止",
+   "url": "https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/",
+   "source": "日経速報",
+   "published_at": "2026-12-18T14:16:57Z",
+   "tags": [
+    "cyber_security"
+   ]
+  },
+  {
+   "title": "住宅ローン軽減策を強化へ 国交相",
+   "url": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
+   "source": "Yahoo!ニュース経済",
+   "published_at": "2026-12-18T12:54:25Z",
+   "tags": [
+    "real_estate"
+   ]
+  },
+  {
+   "title": "全トヨタ労連 7年ぶりに具体的なベア要求水準示す方針案",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de94006",
+   "source": "NHK経済",
+   "published_at": "2026-12-18T12:23:18Z",
+   "tags": [
+    "autos"
+   ]
+  },
+  {
+   "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
+   "source": "NHK経済",
+   "published_at": "2026-12-18T12:12:48Z",
+   "tags": [
+    "cyber_security"
+   ]
+  },
+  {
+   "title": "コナミ通販サイトに不正アクセス 個人情報流出のおそれ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93976",
+   "source": "NHK経済",
+   "published_at": "2026-12-18T11:08:13Z",
+   "tags": [
+    "cyber_security"
+   ]
+  },
+  {
+   "title": "日韓 LNGの緊急融通などで覚書締結",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93936",
+   "source": "NHK経済",
+   "published_at": "2026-12-18T10:10:00Z",
+   "tags": [
+    "resources"
+   ]
+  },
+  {
+   "title": "2027大予測､AI時代の勝者はどこだ 日本の勝機は｢現場｣に､人型ロボや自動運転､植物工場､海洋無人機に見る稼ぐ力",
+   "url": "https://toyokeizai.net/articles/-/967822?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済",
+   "published_at": "2026-12-18T09:00:00Z",
+   "tags": [
+    "ai_datacenter"
+   ]
+  },
+  {
+   "title": "フィジカルAI 「ノエトラ」 初めての言語モデルを公開",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93748",
+   "source": "NHK経済",
+   "published_at": "2026-12-18T08:39:00Z",
+   "tags": [
+    "ai_datacenter"
+   ]
+  },
+  {
+   "title": "ドコモ不正アクセス 見舞金1000円分のプリペイドカード送付へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93735",
+   "source": "NHK経済",
+   "published_at": "2026-12-18T06:31:38Z",
+   "tags": [
+    "cyber_security"
+   ]
+  },
+  {
+   "title": "台湾でエヌビディア半導体盗まれ中国に転売か 台湾メディア",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93686",
+   "source": "NHK経済",
+   "published_at": "2026-12-18T06:16:02Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "古川デジタル相 年末年始のセキュリティー対策を呼びかけ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93691",
+   "source": "NHK経済",
+   "published_at": "2026-12-18T06:05:14Z",
+   "tags": [
+    "cyber_security"
+   ]
+  },
+  {
+   "title": "〈新事実〉アメリカの半導体輸出規制を塗り替えたエヌビディアの｢高圧ロビー活動｣ フアンCEOの娘もSNS工作を主導",
+   "url": "https://toyokeizai.net/articles/-/967926?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済",
+   "published_at": "2026-12-18T06:00:00Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "小泉防衛相の辞任は｢既定路線｣､では次の\"焦点\"は？ 陸自｢私的訓練｣事件があぶり出す高市首相との\"微妙な関係\"の深層",
+   "url": "https://toyokeizai.net/articles/-/967975?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済",
+   "published_at": "2026-12-18T05:30:00Z",
+   "tags": [
+    "defense"
+   ]
+  },
+  {
+   "title": "エヌビディア問題 米 商務長官「ベッセント財務長官らに責任」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93504",
+   "source": "NHK経済",
+   "published_at": "2026-12-18T02:22:00Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "実はTDLより多い､年1600万人来場のUSJ…IPをかたくなに守る､あの任天堂が大規模エリアの展開を任せたワケとは？",
+   "url": "https://toyokeizai.net/articles/-/966229?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済",
+   "published_at": "2026-12-17T23:30:00Z",
+   "tags": [
+    "game_ent"
    ]
   }
  ],
@@ -10450,8 +10453,8 @@
     "業績修正"
    ],
    "tone": "pos",
-   "move_pct": 0.14,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10466,8 +10469,8 @@
     "特別損失"
    ],
    "tone": "neg",
-   "move_pct": 1.78,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10482,8 +10485,8 @@
     "業績修正"
    ],
    "tone": "neutral",
-   "move_pct": -1.73,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10498,8 +10501,8 @@
     "提携・買収"
    ],
    "tone": "neutral",
-   "move_pct": 27.4,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10514,8 +10517,8 @@
     "提携・買収"
    ],
    "tone": "neutral",
-   "move_pct": 0.18,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10530,8 +10533,8 @@
     "増資・希薄化"
    ],
    "tone": "neg",
-   "move_pct": -3.87,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10546,8 +10549,8 @@
     "増資・希薄化"
    ],
    "tone": "neg",
-   "move_pct": -4.98,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10562,8 +10565,8 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": -0.81,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10578,8 +10581,8 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": -1.22,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10594,8 +10597,8 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": -0.29,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10610,8 +10613,8 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": 0.93,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10626,8 +10629,8 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": -1.18,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10642,8 +10645,8 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": -1.06,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10674,8 +10677,8 @@
     "提携・買収"
    ],
    "tone": "neutral",
-   "move_pct": 7.38,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10690,8 +10693,8 @@
     "増資・希薄化"
    ],
    "tone": "neg",
-   "move_pct": -13.56,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10706,8 +10709,8 @@
     "自社株買い"
    ],
    "tone": "pos",
-   "move_pct": -2.57,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10722,8 +10725,8 @@
     "増資・希薄化"
    ],
    "tone": "neg",
-   "move_pct": -7.84,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10786,8 +10789,8 @@
     "自社株買い"
    ],
    "tone": "pos",
-   "move_pct": 2.79,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10802,8 +10805,8 @@
     "自社株買い"
    ],
    "tone": "pos",
-   "move_pct": -5.04,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10819,8 +10822,8 @@
     "業績修正"
    ],
    "tone": "pos",
-   "move_pct": 6.43,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
@@ -10835,14 +10838,31 @@
     "提携・買収"
    ],
    "tone": "neutral",
-   "move_pct": 1.71,
-   "move_basis": "day",
+   "move_pct": null,
+   "move_basis": null,
    "pts_price": null,
    "pts_time": null,
    "limit": null
   }
  ],
  "disclosures_after": [
+  {
+   "code": "2413",
+   "name": "エムスリー",
+   "time": "2026-12-18T16:55:00+09:00",
+   "title": "（変更）公開買付届出書の訂正届出書の提出に伴う「自己株式の取得及び自己株式の公開買付けに関するお知らせ」の変更に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261218599374.pdf",
+   "tags": [
+    "TOB・MBO",
+    "自社株買い"
+   ],
+   "tone": "pos",
+   "move_pct": 0.09,
+   "move_basis": "pts",
+   "pts_price": 1751.5,
+   "pts_time": "2026-12-18T22:34:00+09:00",
+   "limit": null
+  },
   {
    "code": "6787",
    "name": "メイコー",
@@ -10853,6 +10873,38 @@
     "特別損失"
    ],
    "tone": "neg",
+   "move_pct": 1.51,
+   "move_basis": "pts",
+   "pts_price": 10790.0,
+   "pts_time": "2026-12-19T00:01:00+09:00",
+   "limit": null
+  },
+  {
+   "code": "2602",
+   "name": "日清オイリオ",
+   "time": "2026-12-18T16:00:00+09:00",
+   "title": "Boyd Station, LLC の持分取得（子会社化）に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261217598585.pdf",
+   "tags": [
+    "提携・買収"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "2602",
+   "name": "日清オイリオ",
+   "time": "2026-12-18T16:00:00+09:00",
+   "title": "イタリアにおける子会社の増資（連結子会社化・特定子会社化）および食用油脂加工工場の新設に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261217598611.pdf",
+   "tags": [
+    "提携・買収"
+   ],
+   "tone": "neutral",
    "move_pct": null,
    "move_basis": "pts",
    "pts_price": null,
@@ -10917,10 +10969,10 @@
     "提携・買収"
    ],
    "tone": "neutral",
-   "move_pct": null,
+   "move_pct": 0.56,
    "move_basis": "pts",
-   "pts_price": null,
-   "pts_time": null,
+   "pts_price": 2122.9,
+   "pts_time": "2026-12-18T17:47:00+09:00",
    "limit": null
   },
   {
@@ -10933,10 +10985,10 @@
     "業績修正"
    ],
    "tone": "neutral",
-   "move_pct": null,
+   "move_pct": 4.23,
    "move_basis": "pts",
-   "pts_price": null,
-   "pts_time": null,
+   "pts_price": 1109.0,
+   "pts_time": "2026-12-18T23:58:00+09:00",
    "limit": null
   },
   {
@@ -10956,11 +11008,315 @@
    "limit": null
   },
   {
+   "code": "5464",
+   "name": "モリ工業",
+   "time": "2026-12-18T16:30:00+09:00",
+   "title": "自己株式取得に係る事項の決定に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261217598748.pdf",
+   "tags": [
+    "自社株買い"
+   ],
+   "tone": "pos",
+   "move_pct": 0.7,
+   "move_basis": "pts",
+   "pts_price": 844.9,
+   "pts_time": "2026-12-18T21:24:00+09:00",
+   "limit": null
+  },
+  {
    "code": "2471",
    "name": "エスプール",
    "time": "2026-12-18T15:30:00+09:00",
    "title": "株式会社ミチルワグループの株式取得（完全子会社化）及び 特定子会社の異動並びに資金の借入れに関するお知らせ",
    "url": "https://www.release.tdnet.info/inbs/140120261218599395.pdf",
+   "tags": [
+    "提携・買収"
+   ],
+   "tone": "neutral",
+   "move_pct": 0.48,
+   "move_basis": "pts",
+   "pts_price": 210.0,
+   "pts_time": "2026-12-18T22:31:00+09:00",
+   "limit": null
+  },
+  {
+   "code": "2461",
+   "name": "ファンコミ",
+   "time": "2026-12-18T18:00:00+09:00",
+   "title": "株式会社Wacworks及び株式会社Qハックジャパンの株式取得（子会社化）に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261217598760.pdf",
+   "tags": [
+    "提携・買収"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "1435",
+   "name": "ｒｏｂｏｔ ｈｏｍｅ",
+   "time": "2026-12-18T17:00:00+09:00",
+   "title": "配当予想の修正（増配）のお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261216598023.pdf",
+   "tags": [
+    "増配"
+   ],
+   "tone": "pos",
+   "move_pct": 8.7,
+   "move_basis": "pts",
+   "pts_price": 183.7,
+   "pts_time": "2026-12-18T23:58:00+09:00",
+   "limit": null
+  },
+  {
+   "code": "2612",
+   "name": "かどや製油",
+   "time": "2026-12-18T19:15:00+09:00",
+   "title": "（変更）「株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261218599472.pdf",
+   "tags": [
+    "TOB・MBO"
+   ],
+   "tone": "pos",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "2612",
+   "name": "かどや製油",
+   "time": "2026-12-18T19:15:00+09:00",
+   "title": "（株）ITG-Gホールディングスによる公開買付届出書の訂正に伴う「かどや製油（株）の普通株式に対する公開買付けの開始に関するお知らせ」の変更について",
+   "url": "https://www.release.tdnet.info/inbs/140120261218599669.pdf",
+   "tags": [
+    "TOB・MBO"
+   ],
+   "tone": "pos",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "7119",
+   "name": "Ｇ－ハルメクＨＤ",
+   "time": "2026-12-18T18:00:00+09:00",
+   "title": "連結子会社間の合併に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261206592259.pdf",
+   "tags": [
+    "提携・買収"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "4448",
+   "name": "Ｇ－ｋｕｂｅｌｌ",
+   "time": "2026-12-18T17:30:00+09:00",
+   "title": "株式会社mogの株式の取得（子会社化）に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261217598777.pdf",
+   "tags": [
+    "提携・買収"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "4448",
+   "name": "Ｇ－ｋｕｂｅｌｌ",
+   "time": "2026-12-18T17:30:00+09:00",
+   "title": "株式会社Acsportの株式の取得（子会社化）に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261217598741.pdf",
+   "tags": [
+    "提携・買収"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "4448",
+   "name": "Ｇ－ｋｕｂｅｌｌ",
+   "time": "2026-12-18T17:30:00+09:00",
+   "title": "完全子会社の吸収合併に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261217598725.pdf",
+   "tags": [
+    "提携・買収"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "9639",
+   "name": "三協フロンテ",
+   "time": "2026-12-18T16:40:00+09:00",
+   "title": "第三者割当の結果に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261218599291.pdf",
+   "tags": [
+    "増資・希薄化"
+   ],
+   "tone": "neg",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "190A",
+   "name": "Ｇ－Ｃｈｏｒｄｉａ",
+   "time": "2026-12-18T16:30:00+09:00",
+   "title": "第三者割当により発行された第12回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261218599494.pdf",
+   "tags": [
+    "増資・希薄化"
+   ],
+   "tone": "neg",
+   "move_pct": 1.73,
+   "move_basis": "pts",
+   "pts_price": 52.9,
+   "pts_time": "2026-12-18T23:56:00+09:00",
+   "limit": null
+  },
+  {
+   "code": "3476",
+   "name": "Ｒ－投資法人みらい",
+   "time": "2026-12-18T16:30:00+09:00",
+   "title": "2026年10月期 決算短信（ＲＥＩＴ）",
+   "url": "https://www.release.tdnet.info/inbs/140120261218599513.pdf",
+   "tags": [
+    "決算"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "9355",
+   "name": "リンコー",
+   "time": "2026-12-18T16:30:00+09:00",
+   "title": "自己株式の取得及び自己株式立会外買付取引（ToSTNeT-3)による自己株式の買付けに関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261217598270.pdf",
+   "tags": [
+    "自社株買い"
+   ],
+   "tone": "pos",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "3123",
+   "name": "サイボー",
+   "time": "2026-12-18T16:20:00+09:00",
+   "title": "自己株式の取得及び自己株式立会外買付取引（TosTNeT-3）による自己株式の買付けに関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261218599003.pdf",
+   "tags": [
+    "自社株買い"
+   ],
+   "tone": "pos",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "2700",
+   "name": "木徳神糧",
+   "time": "2026-12-18T16:15:00+09:00",
+   "title": "自己株式の取得及び自己株式立会外買付取引(ToSTNeT-3)による自己株式の買付けに関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261216597992.pdf",
+   "tags": [
+    "自社株買い"
+   ],
+   "tone": "pos",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "146A",
+   "name": "コロンビア・ワークス",
+   "time": "2026-12-18T16:00:00+09:00",
+   "title": "期末配当予想の修正（増配）及び配当方針の変更に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261218599109.pdf",
+   "tags": [
+    "増配"
+   ],
+   "tone": "pos",
+   "move_pct": 6.14,
+   "move_basis": "pts",
+   "pts_price": 3180.0,
+   "pts_time": "2026-12-18T23:49:00+09:00",
+   "limit": null
+  },
+  {
+   "code": "2464",
+   "name": "Ａｏｂａ‐ＢＢＴ",
+   "time": "2026-12-18T16:00:00+09:00",
+   "title": "主要株主の異動（予定）及び公開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261218599380.pdf",
+   "tags": [
+    "TOB・MBO"
+   ],
+   "tone": "pos",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "3683",
+   "name": "サイバーリンクス",
+   "time": "2026-12-18T16:00:00+09:00",
+   "title": "株式会社ひむか流通ネットワークの株式の取得（子会社化）に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261218599481.pdf",
+   "tags": [
+    "提携・買収"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": "pts",
+   "pts_price": null,
+   "pts_time": null,
+   "limit": null
+  },
+  {
+   "code": "5284",
+   "name": "ヤマウＨＤ",
+   "time": "2026-12-18T16:00:00+09:00",
+   "title": "連結子会社による孫会社の吸収合併に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261217598121.pdf",
    "tags": [
     "提携・買収"
    ],
@@ -10981,10 +11337,10 @@
     "増資・希薄化"
    ],
    "tone": "neg",
-   "move_pct": null,
+   "move_pct": -1.21,
    "move_basis": "pts",
-   "pts_price": null,
-   "pts_time": null,
+   "pts_price": 245.0,
+   "pts_time": "2026-12-18T18:28:00+09:00",
    "limit": null
   },
   {
@@ -11013,10 +11369,10 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": null,
+   "move_pct": -10.85,
    "move_basis": "pts",
-   "pts_price": null,
-   "pts_time": null,
+   "pts_price": 41.9,
+   "pts_time": "2026-12-18T23:58:00+09:00",
    "limit": null
   },
   {
@@ -11029,10 +11385,10 @@
     "特別損失"
    ],
    "tone": "neg",
-   "move_pct": null,
+   "move_pct": -10.85,
    "move_basis": "pts",
-   "pts_price": null,
-   "pts_time": null,
+   "pts_price": 41.9,
+   "pts_time": "2026-12-18T23:58:00+09:00",
    "limit": null
   },
   {
@@ -11061,10 +11417,10 @@
     "業績修正"
    ],
    "tone": "neutral",
-   "move_pct": null,
+   "move_pct": -3.38,
    "move_basis": "pts",
-   "pts_price": null,
-   "pts_time": null,
+   "pts_price": 535.3,
+   "pts_time": "2026-12-18T23:31:00+09:00",
    "limit": null
   },
   {
@@ -11077,10 +11433,10 @@
     "特別損失"
    ],
    "tone": "neg",
-   "move_pct": null,
+   "move_pct": -1.02,
    "move_basis": "pts",
-   "pts_price": null,
-   "pts_time": null,
+   "pts_price": 580.0,
+   "pts_time": "2026-12-18T23:24:00+09:00",
    "limit": null
   },
   {
@@ -11093,10 +11449,10 @@
     "増配"
    ],
    "tone": "pos",
-   "move_pct": null,
+   "move_pct": 12.42,
    "move_basis": "pts",
-   "pts_price": null,
-   "pts_time": null,
+   "pts_price": 1329.9,
+   "pts_time": "2026-12-18T23:06:00+09:00",
    "limit": null
   },
   {
@@ -11125,48 +11481,16 @@
     "自社株買い"
    ],
    "tone": "pos",
-   "move_pct": null,
+   "move_pct": 4.09,
    "move_basis": "pts",
-   "pts_price": null,
-   "pts_time": null,
-   "limit": null
-  },
-  {
-   "code": "9558",
-   "name": "Ｇ－ジャパニアス",
-   "time": "2026-12-18T15:30:00+09:00",
-   "title": "業績予想の修正に関するお知らせ",
-   "url": "https://www.release.tdnet.info/inbs/140120261218599110.pdf",
-   "tags": [
-    "業績修正"
-   ],
-   "tone": "neutral",
-   "move_pct": null,
-   "move_basis": "pts",
-   "pts_price": null,
-   "pts_time": null,
-   "limit": null
-  },
-  {
-   "code": "9713",
-   "name": "ロイヤルホテル",
-   "time": "2026-12-18T15:30:00+09:00",
-   "title": "営業外収益の計上及び連結業績予想の修正に関するお知らせ",
-   "url": "https://www.release.tdnet.info/inbs/140120261127587899.pdf",
-   "tags": [
-    "業績修正"
-   ],
-   "tone": "neutral",
-   "move_pct": null,
-   "move_basis": "pts",
-   "pts_price": null,
-   "pts_time": null,
+   "pts_price": 535.0,
+   "pts_time": "2026-12-18T21:38:00+09:00",
    "limit": null
   }
  ],
  "disclosure_counts": {
   "session": 274,
-  "after": 106,
+  "after": 223,
   "pts_unavailable": 0
  },
  "sector_history": {
