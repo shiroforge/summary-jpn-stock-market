@@ -1,7 +1,7 @@
 {
  "schema_version": 4,
  "date": "2026-12-30",
- "generated_at": "2026-12-31T20:29:50.631155Z",
+ "generated_at": "2027-01-01T20:49:49.383717Z",
  "sources": [
   "yfinance",
   "JPX TOPIX構成銘柄ウエイト（2026-10-30時点）",
@@ -738,15 +738,14 @@
    "name": "米国 2年",
    "ticker": "DGS2",
    "category": "rates",
-   "close": 4.85,
-   "change": 0.0,
-   "change_pct": 0.0,
-   "change_5d_pct": -0.21,
-   "change_20d_pct": 2.32,
-   "change_5d": -0.01,
-   "change_20d": 0.11,
+   "close": 4.83,
+   "change": -0.02,
+   "change_pct": -0.41,
+   "change_5d_pct": -0.41,
+   "change_20d_pct": -0.21,
+   "change_5d": -0.02,
+   "change_20d": -0.01,
    "spark": [
-    4.84,
     4.86,
     4.86,
     4.79,
@@ -765,9 +764,10 @@
     4.86,
     4.85,
     4.85,
-    4.85
+    4.85,
+    4.83
    ],
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "is_proxy": false,
    "unit": "%"
   },
@@ -4145,7 +4145,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 4
+   "news_count": 3
   },
   {
    "key": "shipping",
@@ -4899,7 +4899,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 4
+   "news_count": 0
   },
   {
    "key": "autos",
@@ -5489,7 +5489,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 3
+   "news_count": 1
   },
   {
    "key": "space",
@@ -5740,7 +5740,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "power_utilities",
@@ -5882,7 +5882,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "pharma",
@@ -6504,555 +6504,6 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
-  },
-  {
-   "key": "ipo",
-   "name": "IPO（上場1年以内）",
-   "change_pct": -0.14,
-   "advancers_ratio": 0.47,
-   "count": 49,
-   "members": [
-    {
-     "code": "618A",
-     "name": "KOMPEITO",
-     "sector33": null,
-     "close": 2148.0,
-     "change_pct": 14.56,
-     "turnover": 1425000000.0,
-     "volume": 663200.0,
-     "volume_ratio": 2.96,
-     "disclosures": []
-    },
-    {
-     "code": "677A",
-     "name": "FOLIOホールディングス",
-     "sector33": null,
-     "close": 841.0,
-     "change_pct": 7.68,
-     "turnover": 842000000.0,
-     "volume": 1001500.0,
-     "volume_ratio": null,
-     "disclosures": []
-    },
-    {
-     "code": "658A",
-     "name": "estie",
-     "sector33": null,
-     "close": 773.0,
-     "change_pct": 7.36,
-     "turnover": 238000000.0,
-     "volume": 307400.0,
-     "volume_ratio": 2.02,
-     "disclosures": []
-    },
-    {
-     "code": "674A",
-     "name": "Ｂｅｙｏｎｔ",
-     "sector33": null,
-     "close": 3275.0,
-     "change_pct": 5.82,
-     "turnover": 2145000000.0,
-     "volume": 655000.0,
-     "volume_ratio": 0.26,
-     "disclosures": []
-    },
-    {
-     "code": "656A",
-     "name": "Allganize Holdings",
-     "sector33": null,
-     "close": 1500.0,
-     "change_pct": 5.41,
-     "turnover": 714000000.0,
-     "volume": 475900.0,
-     "volume_ratio": 2.3,
-     "disclosures": []
-    },
-    {
-     "code": "504A",
-     "name": "イノバセル",
-     "sector33": null,
-     "close": 515.0,
-     "change_pct": 4.46,
-     "turnover": 75000000.0,
-     "volume": 146400.0,
-     "volume_ratio": 1.13,
-     "disclosures": []
-    },
-    {
-     "code": "673A",
-     "name": "ＮＯＴＡ",
-     "sector33": null,
-     "close": 1075.0,
-     "change_pct": 3.56,
-     "turnover": 824000000.0,
-     "volume": 766500.0,
-     "volume_ratio": 0.51,
-     "disclosures": []
-    },
-    {
-     "code": "520A",
-     "name": "ジェイファーマ",
-     "sector33": null,
-     "close": 432.0,
-     "change_pct": 3.1,
-     "turnover": 30000000.0,
-     "volume": 68700.0,
-     "volume_ratio": 0.96,
-     "disclosures": []
-    },
-    {
-     "code": "584A",
-     "name": "LiNKX",
-     "sector33": null,
-     "close": 1798.0,
-     "change_pct": 2.86,
-     "turnover": 89000000.0,
-     "volume": 49600.0,
-     "volume_ratio": 0.92,
-     "disclosures": []
-    },
-    {
-     "code": "660A",
-     "name": "RECEPTIONIST",
-     "sector33": null,
-     "close": 641.0,
-     "change_pct": 2.07,
-     "turnover": 47000000.0,
-     "volume": 73900.0,
-     "volume_ratio": 0.4,
-     "disclosures": []
-    },
-    {
-     "code": "667A",
-     "name": "ジャパンホームシールド",
-     "sector33": null,
-     "close": 1087.0,
-     "change_pct": 1.87,
-     "turnover": 75000000.0,
-     "volume": 68700.0,
-     "volume_ratio": 0.99,
-     "disclosures": []
-    },
-    {
-     "code": "523A",
-     "name": "セイワホールディングス",
-     "sector33": null,
-     "close": 1873.0,
-     "change_pct": 1.35,
-     "turnover": 118000000.0,
-     "volume": 63000.0,
-     "volume_ratio": 0.87,
-     "disclosures": []
-    },
-    {
-     "code": "622A",
-     "name": "テクノクラフト",
-     "sector33": null,
-     "close": 468.0,
-     "change_pct": 1.3,
-     "turnover": 19000000.0,
-     "volume": 40600.0,
-     "volume_ratio": 0.83,
-     "disclosures": []
-    },
-    {
-     "code": "710A",
-     "name": "GROWTH VERSE",
-     "sector33": null,
-     "close": 2118.0,
-     "change_pct": 1.15,
-     "turnover": 717000000.0,
-     "volume": 338400.0,
-     "volume_ratio": null,
-     "disclosures": []
-    },
-    {
-     "code": "603A",
-     "name": "アイ・グリッド・ソリューションズ",
-     "sector33": null,
-     "close": 480.0,
-     "change_pct": 1.05,
-     "turnover": 118000000.0,
-     "volume": 246600.0,
-     "volume_ratio": 0.6,
-     "disclosures": []
-    },
-    {
-     "code": "619A",
-     "name": "オリバー",
-     "sector33": null,
-     "close": 306.0,
-     "change_pct": 0.99,
-     "turnover": 241000000.0,
-     "volume": 787300.0,
-     "volume_ratio": 1.34,
-     "disclosures": []
-    },
-    {
-     "code": "593A",
-     "name": "ティアフォー",
-     "sector33": "情報・通信業",
-     "close": 1870.0,
-     "change_pct": 0.81,
-     "turnover": 2191000000.0,
-     "volume": 1171600.0,
-     "volume_ratio": 0.76,
-     "disclosures": []
-    },
-    {
-     "code": "549A",
-     "name": "ヒトトヒトホールディングス",
-     "sector33": null,
-     "close": 439.0,
-     "change_pct": 0.69,
-     "turnover": 8000000.0,
-     "volume": 18800.0,
-     "volume_ratio": 0.61,
-     "disclosures": []
-    },
-    {
-     "code": "554A",
-     "name": "バトンズ",
-     "sector33": null,
-     "close": 1091.0,
-     "change_pct": 0.55,
-     "turnover": 9000000.0,
-     "volume": 8700.0,
-     "volume_ratio": 0.77,
-     "disclosures": []
-    },
-    {
-     "code": "686A",
-     "name": "ＩＧホールディングス",
-     "sector33": null,
-     "close": 3040.0,
-     "change_pct": 0.33,
-     "turnover": 34000000.0,
-     "volume": 11300.0,
-     "volume_ratio": null,
-     "disclosures": []
-    },
-    {
-     "code": "505A",
-     "name": "ギークリー",
-     "sector33": null,
-     "close": 1200.0,
-     "change_pct": 0.25,
-     "turnover": 31000000.0,
-     "volume": 25900.0,
-     "volume_ratio": 0.75,
-     "disclosures": []
-    },
-    {
-     "code": "559A",
-     "name": "梅乃宿酒造",
-     "sector33": null,
-     "close": 971.0,
-     "change_pct": 0.21,
-     "turnover": 23000000.0,
-     "volume": 24000.0,
-     "volume_ratio": 0.88,
-     "disclosures": []
-    },
-    {
-     "code": "500A",
-     "name": "ＴＯブックス",
-     "sector33": null,
-     "close": 3390.0,
-     "change_pct": 0.15,
-     "turnover": 17000000.0,
-     "volume": 5000.0,
-     "volume_ratio": 0.36,
-     "disclosures": []
-    },
-    {
-     "code": "623A",
-     "name": "ベルテックス",
-     "sector33": null,
-     "close": 409.0,
-     "change_pct": 0.0,
-     "turnover": 24000000.0,
-     "volume": 59400.0,
-     "volume_ratio": 0.56,
-     "disclosures": []
-    },
-    {
-     "code": "519A",
-     "name": "ベーシック",
-     "sector33": null,
-     "close": 228.0,
-     "change_pct": 0.0,
-     "turnover": 6000000.0,
-     "volume": 25300.0,
-     "volume_ratio": 0.54,
-     "disclosures": []
-    },
-    {
-     "code": "646A",
-     "name": "クラサスケミカル",
-     "sector33": "化学",
-     "close": 203.1,
-     "change_pct": -0.15,
-     "turnover": 601000000.0,
-     "volume": 2956900.0,
-     "volume_ratio": 0.9,
-     "disclosures": []
-    },
-    {
-     "code": "621A",
-     "name": "オーディオストック",
-     "sector33": null,
-     "close": 963.0,
-     "change_pct": -0.21,
-     "turnover": 32000000.0,
-     "volume": 33600.0,
-     "volume_ratio": 0.69,
-     "disclosures": []
-    },
-    {
-     "code": "548A",
-     "name": "システムエグゼ",
-     "sector33": null,
-     "close": 923.0,
-     "change_pct": -0.22,
-     "turnover": 8000000.0,
-     "volume": 8300.0,
-     "volume_ratio": 0.63,
-     "disclosures": []
-    },
-    {
-     "code": "581A",
-     "name": "GO",
-     "sector33": "情報・通信業",
-     "close": 3475.0,
-     "change_pct": -0.57,
-     "turnover": 3242000000.0,
-     "volume": 933000.0,
-     "volume_ratio": 0.68,
-     "disclosures": []
-    },
-    {
-     "code": "648A",
-     "name": "ルクレ",
-     "sector33": null,
-     "close": 1880.0,
-     "change_pct": -0.63,
-     "turnover": 121000000.0,
-     "volume": 64500.0,
-     "volume_ratio": 0.75,
-     "disclosures": []
-    },
-    {
-     "code": "604A",
-     "name": "ビーエイブル",
-     "sector33": null,
-     "close": 1058.0,
-     "change_pct": -0.66,
-     "turnover": 125000000.0,
-     "volume": 118200.0,
-     "volume_ratio": 0.21,
-     "disclosures": []
-    },
-    {
-     "code": "542A",
-     "name": "ビタブリッドジャパン",
-     "sector33": null,
-     "close": 1006.0,
-     "change_pct": -0.79,
-     "turnover": 4000000.0,
-     "volume": 3600.0,
-     "volume_ratio": 0.55,
-     "disclosures": []
-    },
-    {
-     "code": "558A",
-     "name": "SQUEEZE",
-     "sector33": null,
-     "close": 7180.0,
-     "change_pct": -0.83,
-     "turnover": 101000000.0,
-     "volume": 14000.0,
-     "volume_ratio": 0.77,
-     "disclosures": []
-    },
-    {
-     "code": "625A",
-     "name": "Skyfall",
-     "sector33": null,
-     "close": 965.0,
-     "change_pct": -1.13,
-     "turnover": 44000000.0,
-     "volume": 45400.0,
-     "volume_ratio": 0.39,
-     "disclosures": []
-    },
-    {
-     "code": "653A",
-     "name": "MabGenesis",
-     "sector33": null,
-     "close": 428.0,
-     "change_pct": -1.15,
-     "turnover": 20000000.0,
-     "volume": 47600.0,
-     "volume_ratio": 0.4,
-     "disclosures": []
-    },
-    {
-     "code": "556A",
-     "name": "犬猫生活",
-     "sector33": null,
-     "close": 2161.0,
-     "change_pct": -1.55,
-     "turnover": 13000000.0,
-     "volume": 6000.0,
-     "volume_ratio": 0.37,
-     "disclosures": []
-    },
-    {
-     "code": "664A",
-     "name": "TOKIUM",
-     "sector33": null,
-     "close": 1001.0,
-     "change_pct": -1.86,
-     "turnover": 57000000.0,
-     "volume": 56500.0,
-     "volume_ratio": 0.64,
-     "disclosures": []
-    },
-    {
-     "code": "589A",
-     "name": "ネイス",
-     "sector33": null,
-     "close": 890.0,
-     "change_pct": -1.87,
-     "turnover": 16000000.0,
-     "volume": 17500.0,
-     "volume_ratio": 0.86,
-     "disclosures": []
-    },
-    {
-     "code": "598A",
-     "name": "チャットプラス",
-     "sector33": null,
-     "close": 906.0,
-     "change_pct": -2.69,
-     "turnover": 15000000.0,
-     "volume": 17000.0,
-     "volume_ratio": 0.89,
-     "disclosures": []
-    },
-    {
-     "code": "550A",
-     "name": "ソフトテックス",
-     "sector33": null,
-     "close": 2257.0,
-     "change_pct": -2.72,
-     "turnover": 2000000.0,
-     "volume": 800.0,
-     "volume_ratio": 0.37,
-     "disclosures": []
-    },
-    {
-     "code": "688A",
-     "name": "コネクティ",
-     "sector33": null,
-     "close": 1340.0,
-     "change_pct": -2.9,
-     "turnover": 37000000.0,
-     "volume": 27500.0,
-     "volume_ratio": null,
-     "disclosures": []
-    },
-    {
-     "code": "607A",
-     "name": "エブリー",
-     "sector33": null,
-     "close": 159.0,
-     "change_pct": -3.05,
-     "turnover": 54000000.0,
-     "volume": 337900.0,
-     "volume_ratio": 1.6,
-     "disclosures": []
-    },
-    {
-     "code": "652A",
-     "name": "トグルホールディングス",
-     "sector33": null,
-     "close": 3570.0,
-     "change_pct": -3.38,
-     "turnover": 165000000.0,
-     "volume": 46300.0,
-     "volume_ratio": 0.74,
-     "disclosures": []
-    },
-    {
-     "code": "627A",
-     "name": "akippa",
-     "sector33": null,
-     "close": 1038.0,
-     "change_pct": -3.71,
-     "turnover": 115000000.0,
-     "volume": 110900.0,
-     "volume_ratio": 0.92,
-     "disclosures": []
-    },
-    {
-     "code": "676A",
-     "name": "スマートニュース",
-     "sector33": null,
-     "close": 870.0,
-     "change_pct": -3.76,
-     "turnover": 278000000.0,
-     "volume": 319600.0,
-     "volume_ratio": 0.35,
-     "disclosures": []
-    },
-    {
-     "code": "634A",
-     "name": "レイヤード",
-     "sector33": null,
-     "close": 1331.0,
-     "change_pct": -4.38,
-     "turnover": 77000000.0,
-     "volume": 58200.0,
-     "volume_ratio": 0.59,
-     "disclosures": []
-    },
-    {
-     "code": "711A",
-     "name": "ユニテックフーズ",
-     "sector33": null,
-     "close": 1376.0,
-     "change_pct": -4.44,
-     "turnover": 754000000.0,
-     "volume": 547900.0,
-     "volume_ratio": null,
-     "disclosures": []
-    },
-    {
-     "code": "669A",
-     "name": "Ｍ＆Ａロイヤルアドバイザリー",
-     "sector33": null,
-     "close": 392.0,
-     "change_pct": -11.91,
-     "turnover": 1479000000.0,
-     "volume": 3772800.0,
-     "volume_ratio": 0.87,
-     "disclosures": []
-    },
-    {
-     "code": "657A",
-     "name": "HiJoJo Partners",
-     "sector33": null,
-     "close": 1029.0,
-     "change_pct": -20.11,
-     "turnover": 9969000000.0,
-     "volume": 9687600.0,
-     "volume_ratio": 1.85,
-     "disclosures": []
-    }
-   ],
    "news_count": 0
   },
   {
@@ -7173,7 +6624,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "next_gen_battery",
@@ -7523,7 +6974,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 4
+   "news_count": 0
   },
   {
    "key": "dc_power_cooling",
@@ -7872,7 +7323,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 4
+   "news_count": 2
   },
   {
    "key": "defense",
@@ -9549,76 +9000,12 @@
  },
  "news": [
   {
-   "title": "レアアース株が映す米中対立の行方、米国の半導体輸出規制が火種",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53b3lFUnZQZkRqY2hucXUtU0tlZ3c4Y0ZXbkV0dTg2SDc3RUozbGVjeTBCdDRLNzJmenVZQ1pBbDdkYTd0aFpTT2d2RE9tRmp5ZUlabTZwY2ZEbmExVG92c3pYOEtsZzl0RGJkZg?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-30T22:21:02Z",
-   "tags": [
-    "semiconductor",
-    "resources"
-   ]
-  },
-  {
-   "title": "大手5行、住宅ローン変動金利据え置き 一部は4月に大幅引き上げも",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iUTJuVVp0WExBNUxKSm1ZZ0ZEQWVURUN6WVc4bURaNEN4MVJMem9pU3U0SWliV2VvYndUVXBzLU0tQ1c0Ujdsa0hRYlNKVTBDNkVQb2lYYTluSVlQM1QwN3cycnB3WUE?oc=5",
-   "source": "朝日新聞",
-   "published_at": "2026-12-30T09:14:15Z",
-   "tags": [
-    "banks",
-    "real_estate"
-   ]
-  },
-  {
-   "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QVXNnZnlhdVp6dDVZUkItUVpWOWM5NUFPSnZ4WmNoWVY2WGdGc3c1VzAyUjlRZnBhV0wwdmdfdVRzMmZmSHRKYWppclAyLVZQQzAwYzVJaXNmMGZRLW5V?oc=5",
-   "source": "NHKニュース",
-   "published_at": "2026-12-30T23:51:00Z",
-   "tags": [
-    "ai_datacenter",
-    "cyber_security"
-   ]
-  },
-  {
-   "title": "東証、午前終値は５万９４３８円 米半導体株安が波及",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wUFJzdzVFRFJMa2xQa0NNd3o5NXNwTHZiYlFZV0NmTTJfQjlGNjh0TzhqQjl4OTNxcWk1REYxcmt3TW1aTGcxd1F6OTMwRWtRaXRWS2NZbE4?oc=5",
-   "source": "山陽新聞",
-   "published_at": "2026-12-30T22:28:38Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
    "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
    "source": "NHK経済",
    "published_at": "2026-12-30T23:06:28Z",
    "tags": [
     "banks"
-   ]
-  },
-  {
-   "title": "東証反落、終値５万８１９８円 半導体関連中心に売り",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aDBJQk8tZHpOcW12VDRoOEM5TGxjb2sxTEx6VktscENwQV9oU0E2N08zSWJ2aDRvR0NrOUprQWFobDBmSDBfa256UVdnRDM1aUExcmZlNm44VUE3a3JpVGxrZWY?oc=5",
-   "source": "山陽新聞",
-   "published_at": "2026-12-30T23:01:35Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "シカゴ日本株先物概況・30日 日経平均先物は25円安の6万0685円",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0dFlldmx4V0NGR1oxc1pXa25NU0hoc1Y4WWZYblRDS1ZfY1ZRV0g5QzNybmFkS3dhZFZUY05FXzQ0T2M0MnpDN0dqRUpnMExyR2FEVTV1eUN4bjVneWQyR2hlSGxlWVMxb04yZw?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-30T21:32:18Z",
-   "tags": []
-  },
-  {
-   "title": "電力のNRG株が一時4.4%高 ハイパースケーラーと電力供給契約",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCVjVUdHNCcmpjNUVEMXN5a1R5T09ubDVmMTdFVzJTdjE1V1Q3R09PcFVTMlZacUtidWJuRDRVUURjeWM0N051REhsNzAzcmRGT1lPRFhneXJpbGpHVEFSWmxBMEFSV1ZlQlhhQw?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-30T16:23:52Z",
-   "tags": [
-    "power_utilities"
    ]
   },
   {
@@ -9631,86 +9018,6 @@
    ]
   },
   {
-   "title": "東証、終値６万３４８４円 小幅続落、米株安重荷で売り注文",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kY1c1SGxsZzFQb2tXSDdEMVVrWkR4TmxxZXhmZktSZ3N0cHVyUXBZRDZpUmE1alJuRHlRV2xiRWUtdE96N1MyN0ZGWEthYlNCRnMzYXZLS2J6TC0xMUVFd2VUUkZjX1Y1cldyVkxDckY?oc=5",
-   "source": "山陽新聞",
-   "published_at": "2026-12-30T23:02:39Z",
-   "tags": []
-  },
-  {
-   "title": "スマホで何でも済む中国を、日本人が旅して分かった「便利さ」と「壁」【再掲】",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9udGZxaDNEc285enJ6ejJUUTVRWTBIaThrZGdVdnp5LXd6dTg3bTBJcnBOdWlzdG1LbDZR?oc=5",
-   "source": "36Kr Japan",
-   "published_at": "2026-12-30T23:01:41Z",
-   "tags": [
-    "electronic_parts"
-   ]
-  },
-  {
-   "title": "シカゴ日経平均先物 大取終値比 505円安 （12月30日）",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pdkdVd2xYRVNBbFRiUGRiQ2RXRVJKVzdicjRRSGxJRjJyZzI1QVhhbndDZFF0cUZNNEg1cUZzZE5EZy13OGVhakhyV25oSTBkNUV0NlgyOExLZy0zX0JoTA?oc=5",
-   "source": "株探",
-   "published_at": "2026-12-30T22:50:32Z",
-   "tags": []
-  },
-  {
-   "title": "東証、午前終値１９２５円安 ＡＩ投資の先行き懸念",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5LUxGZFdVN0xETzgwWkdpQ1QyR1hFUVZsQjN6RkUwZC1Id0VzLTg0NWs5THV5NS1KQ3JBSDhiY2I2RENQVXVyX01adTZ6NWN1UWtoZUhqdEdvQUpIeG9UOV9fcXF0d2MzWXNVY3Z0NTNTOG5HcU5rMEtraXo?oc=5",
-   "source": "山陽新聞",
-   "published_at": "2026-12-30T22:41:15Z",
-   "tags": []
-  },
-  {
-   "title": "日経平均先物、大取の夜間取引で下落 510円安の6万700円",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kVE5mLUpqSkRmbWJaeENUU0dwYkNBcURkaDdSb1RMUnpTeWZoODV6U04yX1lza1MxVWhvSHJweXBHei03dDYzcGY5MjZNV3Q1T0swYm9tV0JodVAtY1IyRmlJNGJESXM1SmIxcw?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-30T22:12:42Z",
-   "tags": []
-  },
-  {
-   "title": "NYダウ続落、493ドル安 半導体・大型ハイテクの一角に売り",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wOTNTV3FXTHpHYXdlakRjQnV6N1BsSDA5YmxKb29qUWtZbWJ2cjRXaHZmSTAwb2R0ZnN5cjdBcmhmQzNpQjluVmxRaV9aNzRLLTRkdHNzblNROS1uSUwwd1N0dnZNQ3dTek9uZg?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-30T21:30:13Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "東京に巨大データセンター、耳慣れぬ事業主 住民不安「責任どこが」 [東京都]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80NHh3UEQyNVlzVVJoeUwxRXlCV0p0OFN4NW9wMktOb005bkdLbjBXWVBjVVhXTjhST3JFZlVUcDljNVlfSEx4clJUVVJiclZCVGM5ZWszWVdBNGc0TmlhY0lUVlRJOEU?oc=5",
-   "source": "朝日新聞",
-   "published_at": "2026-12-30T21:00:00Z",
-   "tags": [
-    "ai_datacenter"
-   ]
-  },
-  {
-   "title": "＜主張＞回顧2026 AIといかに共存するか 国際協調でリスク対策急げ 社説",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13Q3FOMS15T0FKSXgwOWU5WVRKUHlEaHFfUjdsS0JqbHVVNmRPOFNsV1FBOVQxMUJvY2RkLVROWWd3MUtYRDRyWExXdVNOZjJjNmhsX3pBU295SVF6bWxXaWVkN1d1SlBhY1BnQllfUmJGNDQ0RVE?oc=5",
-   "source": "産経ニュース",
-   "published_at": "2026-12-30T20:00:00Z",
-   "tags": [
-    "ai_datacenter"
-   ]
-  },
-  {
-   "title": "堅調だった2026年日本株、為替市場ではドル独歩高｜大橋ひろこ",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zWkpLaDN4ZjJuZ2ZfXy1oUDNrbXVhcjE4SW1ocXdJZEprTERTakE3NmFjV25SMUZjODJ6VDRIcEtkSEJiYnhTcG5pOGxaVUkyWEtrUGJIYTU3dw?oc=5",
-   "source": "note",
-   "published_at": "2026-12-30T16:03:34Z",
-   "tags": []
-  },
-  {
-   "title": "全国銀行協会「ご注意ください」SNSや動画の広告から…不正プログラム感染に「怖いな」「どうやって守れば…」不安の声",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2LWlnRlVWRkx2ZkNKcEU3U2EzTDBxOFd6OGc1ZGZFOXQ3S2JYS1o5YjF0T1ZUNUhrZHRyYW5tNmo0MmYyZk10dFdlUVRjWk0?oc=5",
-   "source": "TRILL",
-   "published_at": "2026-12-30T14:35:00Z",
-   "tags": [
-    "banks"
-   ]
-  },
-  {
    "title": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
    "url": "https://news.web.nhk/newsweb/na/nd-20261230de99549",
    "source": "NHK経済",
@@ -9718,40 +9025,6 @@
    "tags": [
     "banks"
    ]
-  },
-  {
-   "title": "AIはPCで“やりたいこと”をどう変えたのか？ AIエージェントが広がった2026年を振り返る：本田雅一のクロスオーバーデジタル（1/6 ページ） - ITmedia PC USER",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjeE9FbG05LXVaeWhrVkV1U0NUOXB2V2J6MUVMSll1UkZZYlp3MmtPUWQxckd1YTFTa2tMMkV5V0xkTGZOYndCbmVFMGRHRjBiZzRSZGZla3BIMmdoUDJZdUtyTzB6eGJzY0dmVGhJVdIBaEFVX3lxTE55WVA0VmNPWVhDSlhRVk5FN1pxdnpoWGhvQkg1LTZ1d0EzMXBMb0ZXXzM2UUEweDJJc05tV19HQzE2em9LNnlCRDlFRHpRVzhUUmJYZDBzc3NELVFiMktUMkhZbHNlYUVq?oc=5",
-   "source": "ITmedia",
-   "published_at": "2026-12-30T08:00:00Z",
-   "tags": [
-    "ai_datacenter"
-   ]
-  },
-  {
-   "title": "イトーヨーカ堂が中国事業を売却へ 国内の既存店強化のための投資に経営資源集中",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WbWhqbFl3ay1CaHRLNE5XMEtfS3VVRDVSVFAtMHFVN1k0aE9hbXMydmk2LVpnenJIbkhWVVphMlN1S1UwUTl4dHdkZ0pOWi1oM1VqQ0Vlaw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published_at": "2026-12-30T07:24:25Z",
-   "tags": [
-    "resources"
-   ]
-  },
-  {
-   "title": "SSDの値下がりは2027年春に始まり、夏以降に本格化か。一部のNANDメーカーが大幅値下げへ",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qV215dzllNE9CR0E0dGxQdXdOVWZNajJSZ29RMTQyNlhFZDZUN1I1d0trc2R4YmxRNDU5cTc0blJwVVpQaDNub0hhSTZvZXNBWkh2eHZkTlg1cm8yNl9GeE8zQTg1QjB0SElQR0RvTVlxdw?oc=5",
-   "source": "GAZLOG",
-   "published_at": "2026-12-30T03:57:00Z",
-   "tags": [
-    "memory_hbm"
-   ]
-  },
-  {
-   "title": "進む円安、のんびりできない年末年始に 為替介入にらむ",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kUEhmNjVpRnpyS3dGakNXRDRYVnE5UGdQd2ZuTDFPTDdzWmFWNmdxY0xvLXYyMld5NDloUF9xNmdMcnQ0eHdHWnpPejUzT2N3UUJPVW5zVjBlaTBRVWcxcjNBcnZFa2dmcWRtSA?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-30T01:24:24Z",
-   "tags": []
   },
   {
    "title": "小学館 不正アクセスで約228万人分の個人情報漏えいか",
@@ -9781,24 +9054,66 @@
    ]
   },
   {
-   "title": "東証、午前終値５万９９１８円 一進一退の展開、買い戻し",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcTdhaHRoZkZJOUlLUW5EZHBhU29zV1VJVlJZd0dwT3Riem8zTnBORlVVWEM2OGQtbUVtTGxBRjM0RDJlVUtQQ0VlLVFGLXZyMXBFclVJdHJLQWxZbzAtRzZibV82aFp2MHlHanFQTGJpUUdhdE9XdHJZNXl3S3oySDAxR3RCT3ZPSHc?oc=5",
-   "source": "山陽新聞",
-   "published_at": "2026-12-30T23:02:36Z",
+   "title": "東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99487",
+   "source": "NHK経済",
+   "published_at": "2026-12-30T10:12:00Z",
    "tags": []
   },
   {
-   "title": "キオクシア筆頭に株価乱高下の1年 27年の予想・リスクは",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBodnlsYlU2OU1aOW50ZFBoYnV5bkZ6azNIVTR0ckhraUlRWXBDcy1KRDVmaXVGMVBtVUxXdnFiWElhQV8zZlVVYTlkYlBQUmdwVnlFYXIzbG9SZw?oc=5",
-   "source": "北海道新聞デジタル",
-   "published_at": "2026-12-30T13:27:58Z",
+   "title": "株価 6万1000円余でことしの取引終える 年末終値では過去最高",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99429",
+   "source": "NHK経済",
+   "published_at": "2026-12-30T07:22:14Z",
    "tags": []
   },
   {
-   "title": "日本郵政７１８億円の特別損失計上へ、楽天グループ株が下落…１０～１２月期",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wNWptc3NFMUxuUnFDQkRpR2JyTFp4bkptTDkxRnNlbTdKU3ozRlRQRE9fd0pWTWpxVDhwcmhFY1BtTlNMU0w1QTl1U1o4Vmp1dkl6Z2dNZF8zZUxXUWhhTVg5alU?oc=5",
-   "source": "読売新聞",
-   "published_at": "2026-12-30T11:58:00Z",
+   "title": "株価 値上がり キューバ情勢の影響は限定的との見方から",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99210",
+   "source": "NHK経済",
+   "published_at": "2026-12-29T07:15:00Z",
+   "tags": []
+  },
+  {
+   "title": "円相場 162円台の水準 米のキューバ攻撃で“有事のドル買い”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99523",
+   "source": "NHK経済",
+   "published_at": "2026-12-30T09:08:01Z",
+   "tags": []
+  },
+  {
+   "title": "イトーヨーカ堂 中国事業の経営権手放し日本に集中へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99313",
+   "source": "NHK経済",
+   "published_at": "2026-12-29T12:10:39Z",
+   "tags": []
+  },
+  {
+   "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
+   "source": "NHK経済",
+   "published_at": "2026-12-29T10:37:00Z",
+   "tags": []
+  },
+  {
+   "title": "三井住友海上 あいおいニッセイ 採用候補者の情報漏えい",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99265",
+   "source": "NHK経済",
+   "published_at": "2026-12-29T10:27:40Z",
+   "tags": []
+  },
+  {
+   "title": "情報漏えい 2026年は8億7000万件超 年末年始の企業の備えは",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99254",
+   "source": "NHK経済",
+   "published_at": "2026-12-29T09:18:00Z",
+   "tags": []
+  },
+  {
+   "title": "円相場 小幅な値動き キューバ情勢の影響 限定的という見方",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99174",
+   "source": "NHK経済",
+   "published_at": "2026-12-29T09:16:06Z",
    "tags": []
   }
  ],
@@ -10683,7 +9998,7 @@
     1.68,
     0.98,
     3.55,
-    -0.01,
+    0.0,
     -0.17,
     0.63,
     -1.23,
@@ -11046,28 +10361,6 @@
     0.34,
     2.2,
     -0.19
-   ],
-   "ipo": [
-    1.79,
-    -1.6,
-    0.7,
-    0.6,
-    -0.53,
-    0.98,
-    -2.48,
-    2.36,
-    -0.19,
-    -2.12,
-    2.13,
-    0.2,
-    2.66,
-    1.66,
-    -0.17,
-    1.01,
-    -0.96,
-    1.12,
-    3.81,
-    -0.14
    ],
    "electronic_parts": [
     2.78,
